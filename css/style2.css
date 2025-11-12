@@ -1,0 +1,434 @@
+/* --- Variables de Diseño (Paleta y Tipografía) --- */
+:root {
+    --color-principal: #004AAD;
+    --color-principal: #000624;
+    --color-oportunidades: #5EC480;
+    --color-riesgos: #E5734A;
+    --color-fondo: #F0F0F0;
+    --color-texto-claro: #FFFFFF;
+    --color-texto-oscuro: #004AAD;
+    /* Azul profundo sobre fondos claros */
+
+    --font-titulo: 'Montserrat', sans-serif;
+    --font-cuerpo: 'Open Sans', sans-serif;
+}
+
+/* --- Estilos Base --- */
+body {
+    font-family: var(--font-cuerpo);
+    background-color: var(--color-fondo);
+    margin: 0;
+    padding: 40px 20px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: var(--color-texto-oscuro);
+}
+
+/* --- Contenedor Principal de la Infografía --- */
+.infographic-container {
+    width: 100%;
+    max-width: 1400px;
+    margin: 0 auto;
+    background-color: var(--color-texto-claro);
+    border-radius: 12px;
+    box-shadow: 0 10px 30px rgba(0, 74, 173, 0.1);
+    overflow: hidden;
+    /* Para contener los bordes redondeados */
+}
+
+/* --- 1. Cabecera --- */
+.header {
+    background-color: var(--color-principal);
+    color: var(--color-texto-claro);
+    padding: 40px;
+    text-align: center;
+
+}
+
+.header-subtitle {
+    /* display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-bottom: 20px; */
+    display: grid;
+    grid-template-columns: 3fr 2fr 3fr;
+    grid-template-rows: auto;
+    align-items: center;
+
+    img {
+        width: 100%;
+        height: auto;
+        margin-left: 15px;
+    }
+}
+
+.header-icon {
+    font-size: 50px;
+    /* Icono de cerebro/circuito */
+    margin-bottom: 10px;
+}
+
+.header h1 {
+    font-family: var(--font-titulo);
+    font-size: 2.8em;
+    margin: 0;
+    letter-spacing: 1px;
+}
+
+.header h2 {
+    font-family: var(--font-titulo);
+    font-size: 1.8em;
+    margin: 10px 0;
+    font-weight: 700;
+    opacity: 0.9;
+}
+
+.header .intro {
+    font-size: 1.2em;
+    max-width: 800px;
+    margin: 20px auto 0;
+    font-weight: 400;
+    line-height: 1.6;
+}
+
+/* --- 2. Cuerpo Central (2 Columnas) --- */
+.content-body {
+    display: flex;
+    flex-wrap: wrap;
+    /* Para responsividad */
+    padding: 30px;
+    background-color: var(--color-texto-claro);
+    /* Espacio en blanco */
+}
+
+.column {
+    flex: 1;
+    min-width: 400px;
+    /* Mínimo para evitar que se colapse */
+    padding: 30px;
+    margin: 10px;
+    border-radius: 8px;
+}
+
+.column-title {
+    font-family: var(--font-titulo);
+    font-size: 1.8em;
+    margin-top: 0;
+    margin-bottom: 30px;
+    display: flex;
+    align-items: center;
+}
+
+.column-title .icon {
+    font-size: 1.5em;
+    margin-right: 15px;
+}
+
+/* Estilos de las "Tarjetas" de contenido */
+/* .card {
+    display: flex;
+    align-items: flex-start;
+    margin-bottom: 30px;
+} */
+.card-left {
+    display: grid;
+    grid-template-columns: 5fr 2fr;
+}
+
+.card-right {
+    display: grid;
+    grid-template-columns: 2fr 5fr;
+
+}
+
+.left {
+    background-color: #005A2C;
+}
+
+.right {
+    background-color: darkred;
+}
+
+.card-left,
+.card-right {
+
+    margin-bottom: 2rem;
+    color: white;
+
+    .card-final {
+        border: 2px solid white;
+        border-radius: 20px;
+        padding: 10px;
+        /* background-color: #000624; */
+
+
+    }
+
+}
+
+
+.card-inner {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 1rem;
+
+    img {
+        width: 100%;
+        height: auto;
+        border-radius: 50%;
+        margin-right: 20px;
+    }
+
+    p {
+        margin: 0;
+        font-size: 1em;
+        line-height: 1.6;
+        color: white;
+    }
+
+}
+
+h4 {
+    text-align: center;
+    font-size: 1.5rem;
+    margin: 1rem 0;
+}
+
+
+
+.card-content h4 {
+    font-family: var(--font-titulo);
+    font-weight: 700;
+
+    margin: 0 0 8px 0;
+    color: white;
+
+}
+
+.card-content p {
+    margin: 0 0 10px 0;
+    line-height: 1.6;
+    font-size: 1.05em;
+    color: white;
+}
+
+/* --- Columna Izquierda: Oportunidades --- */
+.column.opportunities {
+    /* Fondo Verde Menta (según solicitado) */
+    background-color: rgb(0, 90, 44, .5);
+    ;
+    color: white;
+}
+
+.column-title {
+    /* Título en Verde (más oscuro para contraste) */
+    color: #005A2C;
+    color: white;
+    border-bottom: 3px solid white;
+    padding-bottom: 1rem;
+    text-align: center;
+}
+
+
+
+.column.opportunities .card-content h4,
+.column.opportunities .card-content p {
+    color: white;
+    /* Texto Azul Profundo */
+}
+
+.tool {
+    font-family: var(--font-titulo);
+    font-weight: 700;
+    font-size: 0.9em;
+    display: block;
+    margin-top: 10px;
+    color: #ccc;
+    opacity: 0.9;
+}
+
+/* Iconos de Oportunidades */
+.column.opportunities .card-icon {
+    color: #005A2C;
+    /* Verde oscuro */
+}
+
+/* --- Columna Derecha: Riesgos --- */
+.column.risks {
+    /* Fondo Naranja/Terracota (según solicitado) */
+    background-color: rgb(139, 0, 0, .5);
+    color: white;
+}
+
+.column.risks .column-title {
+    /* Título en Naranja (más oscuro para contraste) */
+    color: #8C3A1D;
+    color: white;
+}
+
+.column.risks .card-content h4,
+.column.risks .card-content p {
+    color: white;
+    /* Texto Azul Profundo */
+}
+
+.reflection {
+    font-family: var(--font-titulo);
+    font-weight: 700;
+    padding: 10px;
+    border-radius: 4px;
+    margin-top: 10px;
+    display: inline-block;
+    font-size: 0.95em;
+    background-color: rgba(255, 255, 255, 0.3);
+    /* Fondo semitransparente */
+    border-left: 4px solid white;
+}
+
+/* Iconos de Riesgos */
+.column.risks .card-icon {
+    color: #8C3A1D;
+    /* Naranja oscuro */
+}
+
+
+/* --- 3. Pie de Página (Call to Action) --- */
+.footer {
+    background-color: var(--color-principal);
+    color: var(--color-texto-claro);
+    padding: 40px;
+    text-align: center;
+}
+
+.footer h3 {
+    font-family: var(--font-titulo);
+    font-weight: 700;
+    font-size: 1.8em;
+    margin: 0 0 30px 0;
+}
+
+.footer-steps {
+    display: flex;
+    justify-content: space-around;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+
+.step {
+    flex: 1;
+    min-width: 280px;
+    max-width: 380px;
+    text-align: left;
+    padding: 20px;
+    border-radius: 8px;
+    background-color: rgba(255, 255, 255, 0.05);
+}
+
+.step h5 {
+    font-family: var(--font-titulo);
+    font-weight: 700;
+    font-size: 1.2em;
+    margin: 0 0 10px 0;
+}
+
+.step p {
+    margin: 0;
+    font-size: 1em;
+    line-height: 1.6;
+    opacity: 0.9;
+}
+.peu {
+    margin-top: 3rem;
+    display: flex;
+    justify-content: space-between;
+}
+
+.licence {
+    display: flex;
+    align-items: center;
+    font-size: 0.9rem;
+    opacity: 0.8;
+    gap: 1rem;    
+    color: var(--color-texto-claro);
+
+    a {
+        color: var(--color-texto-claro);
+        text-decoration: underline;
+    }
+}
+
+.ori-imatges {
+    
+    font-size: 0.9rem;
+    opacity: 0.8;
+    text-align: right;
+}
+
+.author {
+    
+    opacity: 0.8;
+    text-align: center;
+}
+
+/* --- Diseño Responsivo --- */
+@media (max-width: 900px) {
+    .content-body {
+        flex-direction: column;
+        /* Apilar columnas */
+        padding: 15px;
+    }
+
+    .column {
+        min-width: 100%;
+        margin: 10px 0;
+        padding: 20px;
+        box-sizing: border-box;
+        /* Asegurar que el padding no desborde */
+    }
+
+    .footer-steps {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .step {
+        text-align: center;
+        width: 80%;
+        margin-bottom: 15px;
+    }
+}
+
+@media (max-width: 600px) {
+    body {
+        padding: 10px;
+    }
+
+    .header {
+        padding: 30px 20px;
+    }
+
+    .header h1 {
+        font-size: 2em;
+    }
+
+    .header h2 {
+        font-size: 1.4em;
+    }
+
+    .header .intro {
+        font-size: 1em;
+    }
+
+    .column-title {
+        font-size: 1.5em;
+    }
+
+    .card-content h4 {
+        font-size: 1.1em;
+    }
+
+    .card-content p {
+        font-size: 1em;
+    }
+}
